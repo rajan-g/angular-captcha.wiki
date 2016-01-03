@@ -17,7 +17,7 @@
 `<captcha expected="NAU", captchamatcher="myMatcherProp"></captcha>`
 form you controller you can get captcha value form $scope.myMatcherProp
 
-'<!DOCTYPE html>
+`<!DOCTYPE html>
 <html>
 
   <head>
@@ -56,7 +56,7 @@ angular.module('samplecaptcha',['captcha']).controller('sampleCtl',function($sco
   </p>
   </body>
 
-</html>'
+</html>`
   
 **DEMO:**
 http://plnkr.co/edit/rCqvXwTOYxWmlJ8S9S9w?p=preview
