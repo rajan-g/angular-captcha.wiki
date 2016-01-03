@@ -2,7 +2,7 @@
 ### Bower install:
  bower install angular-captcha --save
 
-![](https://drive.google.com/file/d/0B2LaahIQL54hYjE4WGo4ci1QOVU/view?usp=sharing)
+![](https://11b0bd741a3791a2561f4be57b1c145a06d48228-www.googledrive.com/host/0B2LaahIQL54hYjE4WGo4ci1QOVU)
 ###properties: 
 **1.captchamatcher :** 
                    you can get current captcha text form this object
