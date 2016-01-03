@@ -24,10 +24,8 @@ form you controller you can get captcha value form $scope.myMatcherProp
     <link rel="stylesheet" href="style.css">
     <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.4.5/angular.min.js" ></script>
     <script src="angular-captcha.js"></script>
-        <script >// Code goes here
-
-angular.module('samplecaptcha',['captcha']).controller('sampleCtl',function($scope) {
- 
+        <script >
+angular.module('samplecaptcha',['captcha']).controller('sampleCtl',function($scope) { 
   $scope.validate = function() {
     if( $scope.captchaText===$scope.matchText) {
       alert("Valid");
@@ -38,15 +36,12 @@ angular.module('samplecaptcha',['captcha']).controller('sampleCtl',function($sco
 })
 </script>
 </head>
-
   <body ng-app="samplecaptcha" ng-controller="sampleCtl">
     <div>Sample Captcha :</div>
   <captcha expected="NAU", captchamatcher="captchaText"></captcha>
-  <br><br><br>
-  
+  <br><br><br>  
   <p>
-    <span>Captcha Text From Controller : </span>
-    
+    <span>Captcha Text From Controller : </span>    
    <b> {{captchaText}}</b>
   </p>
   <p>
@@ -55,7 +50,6 @@ angular.module('samplecaptcha',['captcha']).controller('sampleCtl',function($sco
     <button ng-click="validate()">Clicke for validation</button>
   </p>
   </body>
-
 </html>`
   
 **DEMO:**
