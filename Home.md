@@ -5,7 +5,7 @@
 **1.captchamatcher :** 
                    you can get current captcha text form this object
 
-** 2.expected :**
+**2.expected :**
                It is have following values. based on the param you will get captcha default values are Numbers and Alphabet in lowercase and uppercase 
 * N: Numbers only
 * A: Alphabets only
