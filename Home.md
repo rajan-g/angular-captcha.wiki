@@ -16,14 +16,15 @@
 
 `<captcha expected="NAU", captchamatcher="myMatcherProp"></captcha>`
 form you controller you can get captcha value form $scope.myMatcherProp
-`<!DOCTYPE html>`
-`<html>`
 
-  `<head>`
-    `<link rel="stylesheet" href="style.css">`
-    `<script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.4.5/angular.min.js" ></script>`
-    `<script src="angular-captcha.js"></script>`
-        `<script >// Code goes here
+'<!DOCTYPE html>
+<html>
+
+  <head>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.4.5/angular.min.js" ></script>
+    <script src="angular-captcha.js"></script>
+        <script >// Code goes here
 
 angular.module('samplecaptcha',['captcha']).controller('sampleCtl',function($scope) {
  
@@ -35,27 +36,27 @@ angular.module('samplecaptcha',['captcha']).controller('sampleCtl',function($sco
     }
   };
 })
-</script>`
-  `</head>`
+</script>
+</head>
 
-  `<body ng-app="samplecaptcha" ng-controller="sampleCtl">`
-    `<div>Sample Captcha :</div>`
-  `<captcha expected="NAU", captchamatcher="captchaText"></captcha>`
-  `<br><br><br>`
+  <body ng-app="samplecaptcha" ng-controller="sampleCtl">
+    <div>Sample Captcha :</div>
+  <captcha expected="NAU", captchamatcher="captchaText"></captcha>
+  <br><br><br>
   
-  `<p>`
-    `<span>Captcha Text From Controller : </span>`
+  <p>
+    <span>Captcha Text From Controller : </span>
     
-   `<b> {{captchaText}}</b>`
-  `</p>`
-  `<p>`
-    `Enter Text: `
-    `<input ng-model="matchText" />`
-    `<button ng-click="validate()">Clicke for validation</button>`
-  `</p>`
-  `</body>`
+   <b> {{captchaText}}</b>
+  </p>
+  <p>
+    Enter Text: 
+    <input ng-model="matchText" />
+    <button ng-click="validate()">Clicke for validation</button>
+  </p>
+  </body>
 
-`</html>`
-
+</html>'
+  
 **DEMO:**
 http://plnkr.co/edit/rCqvXwTOYxWmlJ8S9S9w?p=preview
