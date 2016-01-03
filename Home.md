@@ -13,5 +13,7 @@
 
 **Example :**
 `<captcha expected="NAU", captchamatcher="myMatcherProp"></captcha>`
+**DEMO:**
+http://plnkr.co/edit/rCqvXwTOYxWmlJ8S9S9w?p=preview
 
 form you controller you can get captcha value form $scope.myMatcherProp
